@@ -1,0 +1,8 @@
+{
+  "name": "OkulCep Landing Page",
+  "description": "A high-conversion landing page for OkulCep, a school management and parent information application, featuring a clean modern design, responsive layout, and an AI-powered inquiry assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
